@@ -230,3 +230,13 @@ Potential future improvements include:
 ## Author
 
 Developed as a full-stack software engineering project to demonstrate Java backend development, REST API design, database integration, authentication, inventory management, and React frontend development.
+
+Home Page of Book Website:
+<img width="1642" height="961" alt="image" src="https://github.com/user-attachments/assets/661628d4-88e2-439a-aa4e-aba0ce7e0395" />
+
+Admin Page:
+<img width="1595" height="860" alt="image" src="https://github.com/user-attachments/assets/8b2098b0-466b-428c-8365-014c5e5154f2" />
+
+Customer Page:
+<img width="1735" height="955" alt="image" src="https://github.com/user-attachments/assets/6afa1c83-7427-461d-8c51-56ca09281d69" />
+
