@@ -1,33 +1,33 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
+cat > .gitignore <<'EOF'
+# IntelliJ
+.idea/
+**/.idea/
 *.iml
-*.ipr
+out/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# Java and Maven
+**/target/
+*.class
 
-### VS Code ###
-.vscode/
+# Node and React
+**/node_modules/
+**/dist/
+npm-debug.log*
+
+# Logs
+logs/
+**/logs/
+*.log
+*.gz
+
+# Secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
